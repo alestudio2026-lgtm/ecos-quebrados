@@ -173,9 +173,7 @@
                 "Dia 1. La gran gema Lumen ha vuelto a vibrar. Los mas viejos dicen que es solo el frio. Yo no lo creo.",
                 "Esta noche la luna tenia un borde rojo. Los cuervos no dejaron de graznar hasta el amanecer."
               ],
-              "mode": {
-                "type": "minecraft:replace_all"
-              }
+              "mode": "replace_all"
             }
           ]
         },
@@ -198,9 +196,7 @@
                 "El Lumen se ha quebrado. Vi los fragmentos caer como estrellas hacia la tierra.",
                 "Donde caen, la piedra se vuelve carmesi y los arboles se secan hasta la ceniza."
               ],
-              "mode": {
-                "type": "minecraft:replace_all"
-              }
+              "mode": "replace_all"
             }
           ]
         },
@@ -223,9 +219,7 @@
                 "La plata lunar quema a los corrompidos. Hemos forjado espadas con lo poco que queda.",
                 "Si encuentras esto: un altar de los Vigilantes puede purificar el cristal. Necesitara plata."
               ],
-              "mode": {
-                "type": "minecraft:replace_all"
-              }
+              "mode": "replace_all"
             }
           ]
         },
@@ -248,9 +242,7 @@
                 "El Coloso que custodiaba la gema ya no nos reconoce. Su corazon de cristal late con odio.",
                 "Solo un Corazon de Cristal ofrecido en el pedestal lo despertara para el combate final."
               ],
-              "mode": {
-                "type": "minecraft:replace_all"
-              }
+              "mode": "replace_all"
             }
           ]
         },
@@ -273,9 +265,7 @@
                 "Nuestra reina ha cambiado. La ceniza la viste ahora. Sus caballeros vacios aun la obedecen.",
                 "Dicen que guarda la Llave del Velo, la puerta hacia donde la Umbra espera."
               ],
-              "mode": {
-                "type": "minecraft:replace_all"
-              }
+              "mode": "replace_all"
             }
           ]
         },
@@ -298,9 +288,7 @@
                 "Mas alla del Velo esta el Primer Eco: la oscuridad que el Lumen contenia.",
                 "Si lees esto, termina lo que empezamos. Que la plata te guie. - El ultimo Vigilante"
               ],
-              "mode": {
-                "type": "minecraft:replace_all"
-              }
+              "mode": "replace_all"
             }
           ]
         },

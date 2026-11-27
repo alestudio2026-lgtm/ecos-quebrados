@@ -95,7 +95,7 @@ JOURNAL_TEXTS = [
 ]
 JOURNAL = [{'type': 'minecraft:item', 'name': 'minecraft:written_book', 'weight': 1, 'functions': [
     {'function': 'minecraft:set_book_cover', 'title': {'raw': t}, 'author': 'Vigilante desconocido', 'generation': 2},
-    {'function': 'minecraft:set_written_book_pages', 'pages': pages, 'mode': {'type': 'minecraft:replace_all'}}]} for t, pages in JOURNAL_TEXTS]
+    {'function': 'minecraft:set_written_book_pages', 'pages': pages, 'mode': 'replace_all'}]} for t, pages in JOURNAL_TEXTS]
 
 # =================================================================== RECETAS
 TOOL_PATTERNS = {
@@ -177,8 +177,8 @@ def tags():
     wj(f'{DM}/tags/point_of_interest_type/acquirable_job_site.json', {'replace': False, 'values': [f'{MOD}:silversmith']})
     tag('worldgen/biome', 'minecraft', 'is_overworld', ['crystal_hollows'])
     tag('worldgen/biome', MOD, 'has_structure/watchtower', ['withered_forest', 'fallen_moor'])
-    tag('worldgen/biome', MOD, 'has_structure/lumen_shrine', ['withered_forest'])
-    tag('worldgen/biome', MOD, 'has_structure/fallen_citadel', ['fallen_moor'])
+    tag('worldgen/biome', MOD, 'has_structure/lumen_shrine', ['withered_forest', 'fallen_moor'])
+    tag('worldgen/biome', MOD, 'has_structure/fallen_citadel', ['fallen_moor', 'withered_forest'])
 
 # =================================================================== MUNDO
 def worldgen():
@@ -376,8 +376,8 @@ def structures():
     s.entity(13, 1, 13, B('hollow_knight'))
     s.save(f'{sd}/fallen_citadel.nbt')
 
-    for name, spacing, sep, salt, adapt in (('watchtower', 30, 10, 71839201, 'beard_thin'), ('lumen_shrine', 26, 8, 52819374, 'beard_thin'),
-                                            ('fallen_citadel', 44, 16, 91827364, 'beard_box')):
+    for name, spacing, sep, salt, adapt in (('watchtower', 26, 9, 71839201, 'beard_thin'), ('lumen_shrine', 18, 6, 52819374, 'beard_thin'),
+                                            ('fallen_citadel', 28, 10, 91827364, 'beard_box')):
         wj(f'{D}/worldgen/template_pool/{name}/start.json', {'fallback': 'minecraft:empty', 'elements': [{'weight': 1, 'element': {
             'element_type': 'minecraft:single_pool_element', 'location': m(name), 'processors': 'minecraft:empty', 'projection': 'rigid'}}]})
         wj(f'{D}/worldgen/structure/{name}.json', {'type': 'minecraft:jigsaw', 'biomes': f'#{MOD}:has_structure/{name}', 'step': 'surface_structures',

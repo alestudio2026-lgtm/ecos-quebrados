@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:withered_forest"
+    "ecosquebrados:withered_forest",
+    "ecosquebrados:fallen_moor"
   ]
 }

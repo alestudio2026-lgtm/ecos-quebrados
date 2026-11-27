@@ -41,6 +41,7 @@ jobs:
           printf "online-mode=false\nlevel-seed=12345\n" > run/server.properties
           ./gradlew runServer 2>&1 | tee gametest.log
           grep -q "\[SELFTEST\] Completado" gametest.log
+          ! grep -q "Couldn't parse element" gametest.log
 
       - name: Publicar resultados en la rama ci-output
         if: always()

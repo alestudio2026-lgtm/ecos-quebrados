@@ -5,7 +5,7 @@
    "description": {
     "identifier": "geometry.silver_armor",
     "texture_width": 128,
-    "texture_height": 64,
+    "texture_height": 128,
     "visible_bounds_width": 6,
     "visible_bounds_height": 6,
     "visible_bounds_offset": [
@@ -34,9 +34,9 @@
      "cubes": [
       {
        "origin": [
-        -4,
+        -4.0,
         24,
-        -4
+        -4.0
        ],
        "size": [
         8,
@@ -216,8 +216,8 @@
         4
        ],
        "uv": [
-        74,
-        16
+        52,
+        28
        ],
        "inflate": 1.0
       }
@@ -280,110 +280,146 @@
         4
        ],
        "uv": [
-        90,
-        16
+        68,
+        28
        ],
        "inflate": 1.0
       }
      ]
     },
     {
-     "name": "helm_crest",
+     "name": "plume",
      "pivot": [
       0,
       33,
-      0
+      1
      ],
      "parent": "armorHead",
      "cubes": [
       {
        "origin": [
         -0.5,
-        32,
-        -5
+        33.0,
+        -2
        ],
        "size": [
         1,
         3,
-        10
+        2
        ],
        "uv": [
+        20,
+        37
+       ],
+       "pivot": [
         0,
-        16
+        33,
+        1
+       ],
+       "rotation": [
+        25,
+        0,
+        0
        ]
       },
       {
        "origin": [
-        -5.5,
-        26,
-        -2
+        -0.5,
+        33.5,
+        0
        ],
        "size": [
         1,
-        4,
-        3
+        3,
+        2
        ],
        "uv": [
-        106,
-        16
+        26,
+        37
        ],
        "pivot": [
-        -5,
-        28,
-        0
+        0,
+        33,
+        1
        ],
        "rotation": [
+        33,
         0,
-        0,
-        20
+        0
        ]
       },
       {
        "origin": [
-        4.5,
-        26,
-        -2
+        -0.5,
+        34.0,
+        2
        ],
        "size": [
         1,
-        4,
-        3
+        3,
+        2
        ],
        "uv": [
-        114,
-        16
+        32,
+        37
        ],
        "pivot": [
-        5,
-        28,
-        0
+        0,
+        33,
+        1
        ],
        "rotation": [
+        41,
         0,
-        0,
-        -20
+        0
        ]
       },
       {
        "origin": [
-        -3,
-        27.5,
-        -5.2
+        -0.5,
+        34.5,
+        4
        ],
        "size": [
-        6,
+        1,
+        2,
+        2
+       ],
+       "uv": [
+        44,
+        37
+       ],
+       "pivot": [
+        0,
+        33,
+        1
+       ],
+       "rotation": [
+        49,
+        0,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -4.6,
+        27,
+        -4.8
+       ],
+       "size": [
+        9,
         1,
         1
        ],
        "uv": [
-        48,
-        29
+        70,
+        37
        ]
       }
      ]
     },
     {
-     "name": "right_pauldron",
+     "name": "r_pauldron",
      "pivot": [
       -6,
       23,
@@ -394,24 +430,68 @@
       {
        "origin": [
         -10,
-        21,
+        22,
         -3.5
        ],
        "size": [
         6,
-        4,
+        3,
         7
        ],
        "uv": [
-        22,
+        12,
         16
        ],
        "inflate": 0.3
+      },
+      {
+       "origin": [
+        -10,
+        20,
+        -3.5
+       ],
+       "size": [
+        6,
+        2,
+        7
+       ],
+       "uv": [
+        0,
+        28
+       ],
+       "inflate": 0.3,
+       "pivot": [
+        -7,
+        21,
+        0
+       ],
+       "rotation": [
+        0,
+        0,
+        10
+       ]
+      },
+      {
+       "origin": [
+        -10,
+        21,
+        -3.5
+       ],
+       "size": [
+        1,
+        3,
+        7
+       ],
+       "uv": [
+        64,
+        16
+       ],
+       "inflate": 0.31
       }
      ]
     },
     {
-     "name": "left_pauldron",
+     "name": "l_pauldron",
      "pivot": [
       6,
       23,
@@ -422,45 +502,105 @@
       {
        "origin": [
         4,
-        21,
+        22,
         -3.5
        ],
        "size": [
         6,
-        4,
+        3,
         7
        ],
        "uv": [
-        48,
+        38,
         16
        ],
        "inflate": 0.3
+      },
+      {
+       "origin": [
+        4,
+        20,
+        -3.5
+       ],
+       "size": [
+        6,
+        2,
+        7
+       ],
+       "uv": [
+        26,
+        28
+       ],
+       "inflate": 0.3,
+       "pivot": [
+        7,
+        21,
+        0
+       ],
+       "rotation": [
+        0,
+        0,
+        -10
+       ]
+      },
+      {
+       "origin": [
+        9,
+        21,
+        -3.5
+       ],
+       "size": [
+        1,
+        3,
+        7
+       ],
+       "uv": [
+        80,
+        16
+       ],
+       "inflate": 0.31
       }
      ]
     },
     {
-     "name": "chest_gem",
+     "name": "tabard",
      "pivot": [
       0,
-      20,
+      13,
       -3
      ],
      "parent": "armorBody",
      "cubes": [
       {
        "origin": [
-        -1.5,
-        18,
-        -3.5
+        -2.5,
+        2,
+        -3.2
        ],
        "size": [
-        3,
+        5,
+        11,
+        1
+       ],
+       "uv": [
+        0,
+        16
+       ]
+      },
+      {
+       "origin": [
+        -1,
+        17,
+        -3.3
+       ],
+       "size": [
+        2,
         3,
         1
        ],
        "uv": [
-        20,
-        29
+        38,
+        37
        ]
       },
       {
@@ -475,62 +615,143 @@
         1
        ],
        "uv": [
-        28,
-        29
+        50,
+        37
        ]
       }
      ]
     },
     {
-     "name": "right_knee",
+     "name": "mail_skirt",
+     "pivot": [
+      0,
+      12,
+      0
+     ],
+     "parent": "armorBody",
+     "cubes": [
+      {
+       "origin": [
+        -4.5,
+        8,
+        -2.6
+       ],
+       "size": [
+        9,
+        4,
+        5
+       ],
+       "uv": [
+        96,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "name": "right_greave",
      "pivot": [
       -2,
       6,
-      0
+      -2
      ],
      "parent": "armorRightLeg",
      "cubes": [
       {
        "origin": [
         -4,
-        5,
+        4,
         -3.2
        ],
        "size": [
         4,
-        3,
+        4,
         1
        ],
        "uv": [
         0,
-        29
+        37
        ]
       }
      ]
     },
     {
-     "name": "left_knee",
+     "name": "right_cuff",
+     "pivot": [
+      -2,
+      4,
+      0
+     ],
+     "parent": "armorRightBoot",
+     "cubes": [
+      {
+       "origin": [
+        -4.5,
+        3,
+        -2.5
+       ],
+       "size": [
+        5,
+        1,
+        5
+       ],
+       "uv": [
+        84,
+        28
+       ]
+      }
+     ]
+    },
+    {
+     "name": "left_greave",
      "pivot": [
       2,
       6,
-      0
+      -2
      ],
      "parent": "armorLeftLeg",
      "cubes": [
       {
        "origin": [
         0,
-        5,
+        4,
         -3.2
        ],
        "size": [
         4,
-        3,
+        4,
         1
        ],
        "uv": [
         10,
-        29
+        37
+       ]
+      }
+     ]
+    },
+    {
+     "name": "left_cuff",
+     "pivot": [
+      2,
+      4,
+      0
+     ],
+     "parent": "armorLeftBoot",
+     "cubes": [
+      {
+       "origin": [
+        -0.5,
+        3,
+        -2.5
+       ],
+       "size": [
+        5,
+        1,
+        5
+       ],
+       "uv": [
+        104,
+        28
        ]
       }
      ]
