@@ -400,7 +400,7 @@ def gen_worldgen():
     patch('patch_withered_grass', state('withered_grass'))
     patch('patch_echo_flower', state('echo_flower'), 24, 6)
     patch('patch_ash_berry_bush', state('ash_berry_bush', {'age': '3'}), 16, 4)
-    surface = [{'type': 'minecraft:in_square'}, {'type': 'minecraft:heightmap', 'heightmap': 'WORLD_SURFACE_WLD'}, {'type': 'minecraft:biome'}]
+    surface = [{'type': 'minecraft:in_square'}, {'type': 'minecraft:heightmap', 'heightmap': 'WORLD_SURFACE_WG'}, {'type': 'minecraft:biome'}]
     pf('patch_withered_grass', m('patch_withered_grass'), [{'type': 'minecraft:count', 'count': 5}] + surface)
     pf('patch_withered_grass_dense', m('patch_withered_grass'), [{'type': 'minecraft:count', 'count': 10}] + surface)
     pf('patch_echo_flower', m('patch_echo_flower'), [{'type': 'minecraft:rarity_filter', 'chance': 3}] + surface)
