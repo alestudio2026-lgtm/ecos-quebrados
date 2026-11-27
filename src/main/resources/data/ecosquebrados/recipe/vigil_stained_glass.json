@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ggg",
+    "gfg",
+    "ggg"
+  ],
+  "key": {
+    "g": {
+      "item": "minecraft:glass"
+    },
+    "f": {
+      "item": "ecosquebrados:echo_flower"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:vigil_stained_glass",
+    "count": 8
+  }
+}

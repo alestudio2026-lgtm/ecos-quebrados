@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "///",
+    "www",
+    "wdw"
+  ],
+  "key": {
+    "/": {
+      "item": "minecraft:stick"
+    },
+    "w": {
+      "item": "minecraft:gray_wool"
+    },
+    "d": {
+      "item": "ecosquebrados:ash_dust"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:ashen_tapestry",
+    "count": 2
+  }
+}

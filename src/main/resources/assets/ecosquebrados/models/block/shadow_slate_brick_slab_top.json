@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "ecosquebrados:block/shadow_slate_bricks",
+    "top": "ecosquebrados:block/shadow_slate_bricks",
+    "side": "ecosquebrados:block/shadow_slate_bricks"
+  }
+}

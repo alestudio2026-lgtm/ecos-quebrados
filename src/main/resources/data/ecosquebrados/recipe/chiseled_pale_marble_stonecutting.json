@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ecosquebrados:pale_marble"
+  },
+  "result": {
+    "id": "ecosquebrados:chiseled_pale_marble",
+    "count": 1
+  }
+}

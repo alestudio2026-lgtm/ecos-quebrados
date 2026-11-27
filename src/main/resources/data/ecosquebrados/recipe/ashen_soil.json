@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:coarse_dirt"
+    },
+    {
+      "item": "ecosquebrados:ash_dust"
+    }
+  ],
+  "result": {
+    "id": "ecosquebrados:ashen_soil",
+    "count": 1
+  }
+}

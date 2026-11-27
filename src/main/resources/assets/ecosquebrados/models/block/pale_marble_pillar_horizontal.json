@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "side": "ecosquebrados:block/pale_marble_pillar",
+    "end": "ecosquebrados:block/pale_marble_pillar_top"
+  }
+}

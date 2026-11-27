@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ecosquebrados:shadow_slate"
+  },
+  "result": {
+    "id": "ecosquebrados:shadow_slate_brick_slab",
+    "count": 2
+  }
+}

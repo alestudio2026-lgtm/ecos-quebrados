@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "ecosquebrados:blocks/chiseled_shadow_slate",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ecosquebrados:chiseled_shadow_slate"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

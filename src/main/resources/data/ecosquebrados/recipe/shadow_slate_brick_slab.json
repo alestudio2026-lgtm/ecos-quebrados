@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:shadow_slate_bricks"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:shadow_slate_brick_slab",
+    "count": 6
+  }
+}

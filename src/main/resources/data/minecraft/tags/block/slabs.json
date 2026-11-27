@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ecosquebrados:shadow_slate_slab",
+    "ecosquebrados:shadow_slate_brick_slab",
+    "ecosquebrados:pale_marble_slab",
+    "ecosquebrados:pale_marble_brick_slab"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "sss",
+    "b b"
+  ],
+  "key": {
+    "s": {
+      "item": "ecosquebrados:shadow_slate_brick_slab"
+    },
+    "b": {
+      "item": "ecosquebrados:shadow_slate_bricks"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:stone_bench",
+    "count": 2
+  }
+}

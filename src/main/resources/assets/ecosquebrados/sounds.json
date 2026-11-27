@@ -1,0 +1,70 @@
+{
+  "entity.raven.caw": {
+    "sounds": [
+      "ecosquebrados:entity/raven/caw1",
+      "ecosquebrados:entity/raven/caw2",
+      "ecosquebrados:entity/raven/caw3"
+    ],
+    "subtitle": "subtitles.ecosquebrados.raven.caw"
+  },
+  "entity.raven.hurt": {
+    "sounds": [
+      "ecosquebrados:entity/raven/hurt1"
+    ],
+    "subtitle": "subtitles.ecosquebrados.raven.hurt"
+  },
+  "entity.ashen_deer.ambient": {
+    "sounds": [
+      "ecosquebrados:entity/ashen_deer/ambient1",
+      "ecosquebrados:entity/ashen_deer/ambient2"
+    ],
+    "subtitle": "subtitles.ecosquebrados.ashen_deer.ambient"
+  },
+  "entity.ashen_deer.hurt": {
+    "sounds": [
+      "ecosquebrados:entity/ashen_deer/hurt1"
+    ],
+    "subtitle": "subtitles.ecosquebrados.ashen_deer.hurt"
+  },
+  "entity.withered.ambient": {
+    "sounds": [
+      "ecosquebrados:entity/withered/ambient1",
+      "ecosquebrados:entity/withered/ambient2",
+      "ecosquebrados:entity/withered/ambient3"
+    ],
+    "subtitle": "subtitles.ecosquebrados.withered.ambient"
+  },
+  "entity.withered.hurt": {
+    "sounds": [
+      "ecosquebrados:entity/withered/hurt1",
+      "ecosquebrados:entity/withered/hurt2"
+    ],
+    "subtitle": "subtitles.ecosquebrados.withered.hurt"
+  },
+  "entity.withered.death": {
+    "sounds": [
+      "ecosquebrados:entity/withered/death1"
+    ],
+    "subtitle": "subtitles.ecosquebrados.withered.death"
+  },
+  "item.silver.smite": {
+    "sounds": [
+      "ecosquebrados:item/silver/smite1",
+      "ecosquebrados:item/silver/smite2"
+    ],
+    "subtitle": "subtitles.ecosquebrados.silver.smite"
+  },
+  "ambient.withered_forest.mood": {
+    "sounds": [
+      "ecosquebrados:ambient/withered_forest/mood1"
+    ]
+  },
+  "music.withered_forest": {
+    "sounds": [
+      {
+        "name": "ecosquebrados:music/withered_forest",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "ecosquebrados:block/ash_planks",
+    "top": "ecosquebrados:block/ash_planks",
+    "side": "ecosquebrados:block/ash_planks"
+  }
+}

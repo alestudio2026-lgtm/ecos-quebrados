@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "ecosquebrados:shadow_slate_bricks"
+  },
+  "result": {
+    "id": "ecosquebrados:cracked_shadow_slate_bricks"
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}

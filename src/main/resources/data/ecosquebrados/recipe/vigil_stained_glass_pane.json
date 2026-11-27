@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ggg",
+    "ggg"
+  ],
+  "key": {
+    "g": {
+      "item": "ecosquebrados:vigil_stained_glass"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:vigil_stained_glass_pane",
+    "count": 16
+  }
+}

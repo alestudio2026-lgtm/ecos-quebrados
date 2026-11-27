@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:silver_ingot"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:silver_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "ecosquebrados:silver_shovel"
+  },
+  "result": {
+    "id": "ecosquebrados:silver_nugget"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ecosquebrados:ash_berries"
+    },
+    {
+      "item": "ecosquebrados:ash_berries"
+    },
+    {
+      "item": "ecosquebrados:ash_berries"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:eggs"
+    }
+  ],
+  "result": {
+    "id": "ecosquebrados:ash_berry_pie",
+    "count": 1
+  }
+}

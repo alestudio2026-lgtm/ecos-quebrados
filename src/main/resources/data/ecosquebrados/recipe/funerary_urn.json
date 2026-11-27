@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "m m",
+    "mbm",
+    " m "
+  ],
+  "key": {
+    "m": {
+      "item": "ecosquebrados:pale_marble"
+    },
+    "b": {
+      "item": "minecraft:bone"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:funerary_urn",
+    "count": 1
+  }
+}

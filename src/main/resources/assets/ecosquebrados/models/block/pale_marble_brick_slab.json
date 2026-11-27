@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "ecosquebrados:block/pale_marble_bricks",
+    "top": "ecosquebrados:block/pale_marble_bricks",
+    "side": "ecosquebrados:block/pale_marble_bricks"
+  }
+}

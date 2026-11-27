@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "misc",
+  "ingredient": {
+    "item": "ecosquebrados:raw_venison"
+  },
+  "result": {
+    "id": "ecosquebrados:cooked_venison"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

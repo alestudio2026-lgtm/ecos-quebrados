@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ecosquebrados:block/ash_slab"
+    },
+    "type=top": {
+      "model": "ecosquebrados:block/ash_slab_top"
+    },
+    "type=double": {
+      "model": "ecosquebrados:block/ash_planks"
+    }
+  }
+}

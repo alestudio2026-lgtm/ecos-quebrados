@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ecosquebrados:block/chiseled_shadow_slate"
+  }
+}

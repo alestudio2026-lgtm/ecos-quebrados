@@ -1,0 +1,76 @@
+name: Build
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build
+        id: build
+        continue-on-error: true
+        run: |
+          chmod +x gradlew
+          set -o pipefail
+          ./gradlew build --stacktrace 2>&1 | tee build.log
+
+      - name: Servidor de prueba (valida registros, datos y generacion de mundo)
+        id: gametest
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 20
+        run: |
+          set -o pipefail
+          mkdir -p run
+          echo "eula=true" > run/eula.txt
+          printf "online-mode=false\nlevel-seed=12345\n" > run/server.properties
+          ./gradlew runServer 2>&1 | tee gametest.log
+          grep -q "\[SELFTEST\] Completado" gametest.log
+
+      - name: Publicar resultados en la rama ci-output
+        if: always()
+        run: |
+          mkdir -p /tmp/out
+          cp build.log /tmp/out/ 2>/dev/null || true
+          cp gametest.log /tmp/out/ 2>/dev/null || true
+          cp build/libs/*.jar /tmp/out/ 2>/dev/null || true
+          cp -r run/logs /tmp/out/run-logs 2>/dev/null || true
+          cp -r run/crash-reports /tmp/out/crash-reports 2>/dev/null || true
+          grep -h -E "ERROR|Exception|Caused by|Failed to|Couldn't|Unknown|Missing" gametest.log 2>/dev/null | head -400 > /tmp/out/errors.txt || true
+          cat > /tmp/out/status.txt <<STATUS
+          commit=${GITHUB_SHA}
+          build=${{ steps.build.outcome }}
+          gametest=${{ steps.gametest.outcome }}
+          STATUS
+          cd /tmp/out
+          git init -q -b ci-output
+          git config user.name "ci-bot"
+          git config user.email "ci-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "CI output for ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" ci-output
+
+      - uses: actions/upload-artifact@v4
+        if: steps.build.outcome == 'success'
+        with:
+          name: ecos-quebrados-jar
+          path: build/libs/*.jar
+
+      - name: Fallar si algo salió mal
+        if: steps.build.outcome != 'success' || steps.gametest.outcome != 'success'
+        run: exit 1

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ppp",
+    "bab",
+    "ppp"
+  ],
+  "key": {
+    "p": {
+      "item": "ecosquebrados:ash_planks"
+    },
+    "b": {
+      "item": "minecraft:book"
+    },
+    "a": {
+      "item": "minecraft:amethyst_shard"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:arcane_bookshelf",
+    "count": 1
+  }
+}

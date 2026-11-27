@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "i i",
+    "ici",
+    "sss"
+  ],
+  "key": {
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "c": {
+      "tag": "minecraft:coals"
+    },
+    "s": {
+      "item": "ecosquebrados:shadow_slate"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:brazier",
+    "count": 1
+  }
+}

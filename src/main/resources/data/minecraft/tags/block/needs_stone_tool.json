@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ecosquebrados:silver_ore",
+    "ecosquebrados:deepslate_silver_ore",
+    "ecosquebrados:raw_silver_block",
+    "ecosquebrados:silver_block"
+  ]
+}

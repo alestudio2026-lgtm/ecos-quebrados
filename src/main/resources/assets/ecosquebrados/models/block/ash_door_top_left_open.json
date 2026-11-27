@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_door_top_left_open",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "top": "ecosquebrados:block/ash_door_top",
+    "bottom": "ecosquebrados:block/ash_door_bottom"
+  }
+}

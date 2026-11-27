@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "nnn",
+    "nfn",
+    "nnn"
+  ],
+  "key": {
+    "n": {
+      "item": "ecosquebrados:silver_nugget"
+    },
+    "f": {
+      "item": "ecosquebrados:echo_flower"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:crystal_lantern",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:ash_planks"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:ash_slab",
+    "count": 6
+  }
+}

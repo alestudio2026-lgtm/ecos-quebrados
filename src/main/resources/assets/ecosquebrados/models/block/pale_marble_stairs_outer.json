@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "ecosquebrados:block/pale_marble",
+    "top": "ecosquebrados:block/pale_marble",
+    "side": "ecosquebrados:block/pale_marble"
+  }
+}

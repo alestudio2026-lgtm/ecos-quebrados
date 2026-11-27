@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:stripped_ash_log"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:stripped_ash_wood",
+    "count": 3
+  }
+}

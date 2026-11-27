@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ecosquebrados:shadow_slate"
+  },
+  "result": {
+    "id": "ecosquebrados:chiseled_shadow_slate",
+    "count": 1
+  }
+}

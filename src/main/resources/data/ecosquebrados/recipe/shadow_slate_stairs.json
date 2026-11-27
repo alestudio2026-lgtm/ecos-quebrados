@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:shadow_slate"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:shadow_slate_stairs",
+    "count": 4
+  }
+}

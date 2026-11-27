@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "n",
+    "i",
+    "n"
+  ],
+  "key": {
+    "n": {
+      "item": "ecosquebrados:silver_nugget"
+    },
+    "i": {
+      "item": "ecosquebrados:silver_ingot"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:silver_chain",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ecosquebrados:block/ashen_tapestry"
+    },
+    "facing=east": {
+      "model": "ecosquebrados:block/ashen_tapestry",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ecosquebrados:block/ashen_tapestry",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ecosquebrados:block/ashen_tapestry",
+      "y": 270
+    }
+  }
+}

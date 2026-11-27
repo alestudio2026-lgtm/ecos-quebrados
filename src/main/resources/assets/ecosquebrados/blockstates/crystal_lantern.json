@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "ecosquebrados:block/crystal_lantern"
+    },
+    "hanging=true": {
+      "model": "ecosquebrados:block/crystal_lantern_hanging"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ecosquebrados:block/gargoyle_statue"
+    },
+    "facing=east": {
+      "model": "ecosquebrados:block/gargoyle_statue",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ecosquebrados:block/gargoyle_statue",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ecosquebrados:block/gargoyle_statue",
+      "y": 270
+    }
+  }
+}

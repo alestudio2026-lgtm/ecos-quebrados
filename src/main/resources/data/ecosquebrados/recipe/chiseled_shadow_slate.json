@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:shadow_slate_slab"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:chiseled_shadow_slate",
+    "count": 1
+  }
+}

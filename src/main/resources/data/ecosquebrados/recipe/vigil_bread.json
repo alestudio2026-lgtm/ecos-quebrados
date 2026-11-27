@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "wbw"
+  ],
+  "key": {
+    "w": {
+      "item": "minecraft:wheat"
+    },
+    "b": {
+      "item": "ecosquebrados:ash_berries"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:vigil_bread",
+    "count": 1
+  }
+}

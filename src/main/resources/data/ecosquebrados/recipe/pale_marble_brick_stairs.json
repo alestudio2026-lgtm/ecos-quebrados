@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:pale_marble_bricks"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:pale_marble_brick_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ecosquebrados:block/pale_marble_slab"
+    },
+    "type=top": {
+      "model": "ecosquebrados:block/pale_marble_slab_top"
+    },
+    "type=double": {
+      "model": "ecosquebrados:block/pale_marble"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:ash_planks"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:ash_trapdoor",
+    "count": 2
+  }
+}

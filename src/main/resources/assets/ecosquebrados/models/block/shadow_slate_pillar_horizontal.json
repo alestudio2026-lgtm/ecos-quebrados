@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "side": "ecosquebrados:block/shadow_slate_pillar",
+    "end": "ecosquebrados:block/shadow_slate_pillar_top"
+  }
+}

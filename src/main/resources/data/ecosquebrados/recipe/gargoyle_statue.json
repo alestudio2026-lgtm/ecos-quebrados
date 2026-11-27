@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "sds",
+    "sss",
+    "s s"
+  ],
+  "key": {
+    "s": {
+      "item": "ecosquebrados:shadow_slate"
+    },
+    "d": {
+      "item": "ecosquebrados:ash_dust"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:gargoyle_statue",
+    "count": 1
+  }
+}

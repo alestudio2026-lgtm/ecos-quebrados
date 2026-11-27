@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "ecosquebrados:block/stripped_ash_log",
+    "end": "ecosquebrados:block/stripped_ash_log_top"
+  }
+}

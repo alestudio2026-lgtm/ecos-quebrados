@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/chain",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "particle": "ecosquebrados:block/silver_chain",
+    "all": "ecosquebrados:block/silver_chain"
+  }
+}

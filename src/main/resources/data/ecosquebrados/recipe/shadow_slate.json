@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#d#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:cobbled_deepslate"
+    },
+    "d": {
+      "item": "ecosquebrados:ash_dust"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:shadow_slate",
+    "count": 8
+  }
+}
