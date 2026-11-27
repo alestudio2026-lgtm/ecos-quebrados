@@ -1,0 +1,212 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :generateModMetadata UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+
+> Task :downloadAssets
+Loaded 131 artifacts from /home/runner/work/ecos-quebrados/ecos-quebrados/build/tmp/downloadAssets/nfrt_artifact_manifest.properties
+Downloading asset index 17
+Using Minecraft asset root: /home/runner/.gradle/caches/neoformruntime/assets
+  ↓ https://piston-meta.mojang.com/v1/packages/4fc3285e30475a125296ed16c2c79a7a9bc3668c/17.json
+
+> Task :writeServerLegacyClasspath
+> Task :prepareServerRun
+
+> Task :runServer
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[19:51:47] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserverdev, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.267, --fml.neoFormVersion, 20240808.144430, --nogui]
+[19:51:47] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13+9-LTS
+[19:51:47] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13 by Eclipse Adoptium; OS Linux arch amd64 version 7.0.0-1020-azure
+[19:51:47] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserverdev
+[19:51:47] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%2394!/ Service=ModLauncher Env=SERVER
+[19:51:47] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[19:51:47] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Ecos Quebrados 1.0.0 (ecosquebrados)
+		GeckoLib 4 4.9.5 (geckolib)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.267 (neoforge)
+		TerraBlender 4.1.0.8 (terrablender)
+[19:51:48] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[19:51:48] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, ., --nogui]
+[19:51:48] [main/WARN] [mixin/]: Reference map 'terrablender.refmap.json' for terrablender.mixins.json could not be read. If this is a development environment you can ignore this message
+[19:51:48] [main/WARN] [mixin/]: Reference map 'terrablender.refmap.json' for terrablender_neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[19:51:48] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[19:51:49] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[19:51:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[19:51:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[19:51:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[19:51:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[19:51:53] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[19:51:53] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.267, for MC 1.21.1
+[19:51:54] [modloading-worker-0/INFO] [co.sa.ec.EcosQuebrados/]: Ecos Quebrados: los ecos despiertan...
+[19:51:54] [modloading-sync-worker/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[19:51:54] [modloading-sync-worker/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
+[19:51:54] [modloading-sync-worker/INFO] [terrablender/]: Registered region ecosquebrados:overworld to index 1 for type OVERWORLD
+[19:51:54] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[19:51:54] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/ecos-quebrados/ecos-quebrados/build/moddev/artifacts/neoforge-21.1.267.jar%23125!/assets/.mcassetsroot' uses unexpected schema
+[19:51:54] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/runner/work/ecos-quebrados/ecos-quebrados/build/moddev/artifacts/neoforge-21.1.267.jar%23125!/data/.mcassetsroot' uses unexpected schema
+[19:51:54] [main/INFO] [minecraft/Main]: No existing world data, creating new world
+[19:51:55] [main/INFO] [minecraft/RecipeManager]: Loaded 1467 recipes
+[19:51:55] [main/INFO] [minecraft/AdvancementTree]: Loaded 1416 advancements
+[19:51:55] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.21.1
+[19:51:55] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[19:51:55] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[19:51:55] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[19:51:55] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on *:25565
+[19:51:55] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
+[19:51:55] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:51:55] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[19:51:55] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:51:55] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:51:55] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
+[19:51:55] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld
+[19:51:55] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[19:52:00] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[19:52:00] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[19:52:00] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[19:52:01] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[19:52:01] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 18%
+[19:52:02] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 18%
+[19:52:02] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 18%
+[19:52:03] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 51%
+[19:52:03] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 51%
+[19:52:04] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 51%
+[19:52:04] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 4191 ms
+[19:52:04] [Server thread/INFO] [minecraft/DedicatedServer]: Done (8.707s)! For help, type "help"
+[19:52:04] [Server thread/INFO] [ne.ne.ne.ga.GameTestHooks/]: Enabled Gametest Namespaces: []
+[19:52:04] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[19:52:04] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] Inicio. Recetas cargadas del mod: 177
+[19:52:04] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > locate biome ecosquebrados:withered_forest
+[19:52:04] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest ecosquebrados:withered_forest is at [-224, 144, 288] (452 blocks away)
+[19:52:04] [Server thread/INFO] [minecraft/LocateCommand]: Locating element ecosquebrados:withered_forest took 33 ms
+[19:52:04] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > locate biome ecosquebrados:fallen_moor
+[19:52:04] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest ecosquebrados:fallen_moor is at [-288, 144, 352] (543 blocks away)
+[19:52:04] [Server thread/INFO] [minecraft/LocateCommand]: Locating element ecosquebrados:fallen_moor took 35 ms
+[19:52:04] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > forceload add 0 0
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 0] in Overworld to be force loaded
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:ash_tree 0 ~ 0
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:ash_tree_dead 8 ~ 8
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:ash_tree_tall 16 ~ 0
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:withered_forest_trees 4 ~ 12
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:moor_boulder 12 ~ 12
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:patch_withered_grass 2 ~ 2
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:patch_echo_flower 2 ~ 2
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:patch_ash_berry_bush 2 ~ 2
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > locate biome ecosquebrados:crystal_hollows
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest ecosquebrados:crystal_hollows is at [96, 16, 320] (374 blocks away)
+[19:52:05] [Server thread/INFO] [minecraft/LocateCommand]: Locating element ecosquebrados:crystal_hollows took 24 ms
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > locate structure ecosquebrados:watchtower
+[19:52:05] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest ecosquebrados:watchtower is at [592, ~, -1136] (1210 blocks away)
+[19:52:05] [Server thread/INFO] [minecraft/LocateCommand]: Locating element ecosquebrados:watchtower took 868 ms
+[19:52:05] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > locate structure ecosquebrados:lumen_shrine
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest ecosquebrados:lumen_shrine is at [-544, ~, -1280] (1402 blocks away)
+[19:52:06] [Server thread/INFO] [minecraft/LocateCommand]: Locating element ecosquebrados:lumen_shrine took 128 ms
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > locate structure ecosquebrados:fallen_citadel
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: The nearest ecosquebrados:fallen_citadel is at [-320, ~, 272] (515 blocks away)
+[19:52:06] [Server thread/INFO] [minecraft/LocateCommand]: Locating element ecosquebrados:fallen_citadel took 15 ms
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:corrupted_stone_blob 0 40 0
+[19:52:06] [Server thread/ERROR] [minecraft/ChunkAccess]: Unprimed heightmap: OCEAN_FLOOR_WG 8 8
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Placed "ecosquebrados:corrupted_stone_blob" at 0, 40, 0
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place feature ecosquebrados:patch_lumen_clusters 0 ~ 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Failed to place feature
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place template ecosquebrados:watchtower 40 ~ 40
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place template ecosquebrados:lumen_shrine 60 ~ 40
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > place template ecosquebrados:fallen_citadel 80 ~ 40
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:crystal_fox 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Crystal Fox
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:crystal_stalker 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Crystal Stalker
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:quartz_spider 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Quartz Spider
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:hollow_knight 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Hollow Knight
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:gargoyle 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Gargoyle
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:shadow_wanderer 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Shadow Wanderer
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:eclipse_herald 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Eclipse Herald
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:fractured_colossus 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new The Fractured Colossus
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:silver_golem 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Silver Golem
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:wisp 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Wisp
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:hermit 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new The Hermit
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:ash_queen 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new The Ash Queen
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:first_echo 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new The First Echo
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:lumen_bolt 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Lumen Bolt
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > ecosquebrados eclipse start
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > ecosquebrados eclipse stop
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > execute in ecosquebrados:veil run forceload add 0 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Marked chunk [0, 0] in ecosquebrados:veil to be force loaded
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > execute in ecosquebrados:veil run place feature ecosquebrados:ore_eclipsium 0 40 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: That position is not loaded
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > loot spawn 0 100 0 loot ecosquebrados:chests/watchtower
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 8 items
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > loot spawn 0 100 0 loot ecosquebrados:chests/fallen_citadel
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 5 items
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > loot spawn 0 100 0 loot ecosquebrados:entities/fractured_colossus
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 4 items
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > loot spawn 0 100 0 loot ecosquebrados:entities/first_echo
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 4 items
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:raven 0 120 0
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Raven
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:ashen_deer 2 120 2
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Ashen Deer
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > summon ecosquebrados:withered 4 120 4
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Withered
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > give @a ecosquebrados:silver_sword
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: No player was found
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > loot spawn 0 100 0 loot ecosquebrados:entities/withered
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 2 items
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > loot spawn 0 100 0 loot ecosquebrados:entities/ashen_deer
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 2 items
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > loot spawn 0 100 0 loot ecosquebrados:entities/raven
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 0 [Air]
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > loot spawn 0 100 0 loot ecosquebrados:blocks/ash_leaves
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 0 items
+[19:52:06] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] > loot spawn 0 100 0 loot ecosquebrados:blocks/silver_ore
+[19:52:06] [Server thread/INFO] [minecraft/MinecraftServer]: Dropped 1 [Raw Moonsilver]
+[19:52:21] [Server thread/INFO] [co.sa.ec.EcosQuebrados/]: [SELFTEST] Completado. Apagando servidor.
+[19:52:21] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[19:52:21] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[19:52:21] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[19:52:22] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[19:52:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[19:52:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/ecosquebrados:veil
+[19:52:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[19:52:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[19:52:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[19:52:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (veil): All chunks are saved
+[19:52:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[19:52:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/gametest-1795809102293.json
+
+BUILD SUCCESSFUL in 44s
+8 actionable tasks: 4 executed, 4 up-to-date
