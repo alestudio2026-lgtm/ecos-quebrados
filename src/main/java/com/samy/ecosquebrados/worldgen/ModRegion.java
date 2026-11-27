@@ -26,6 +26,8 @@ public class ModRegion extends Region {
             builder.replaceBiome(Biomes.OLD_GROWTH_SPRUCE_TAIGA, ModBiomes.WITHERED_FOREST);
             builder.replaceBiome(Biomes.PLAINS, ModBiomes.FALLEN_MOOR);
             builder.replaceBiome(Biomes.WINDSWEPT_HILLS, ModBiomes.FALLEN_MOOR);
+            builder.replaceBiome(Biomes.DRIPSTONE_CAVES, ModBiomes.CRYSTAL_HOLLOWS);
+            builder.replaceBiome(Biomes.LUSH_CAVES, ModBiomes.CRYSTAL_HOLLOWS);
         });
     }
 }

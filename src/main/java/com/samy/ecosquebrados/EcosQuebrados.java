@@ -26,6 +26,8 @@ public class EcosQuebrados {
         ModSounds.SOUNDS.register(modBus);
         ModArmorMaterials.ARMOR_MATERIALS.register(modBus);
         ModCreativeTabs.TABS.register(modBus);
+        ModVillagers.POI_TYPES.register(modBus);
+        ModVillagers.PROFESSIONS.register(modBus);
 
         modBus.addListener(this::commonSetup);
         container.registerConfig(ModConfig.Type.COMMON, Config.SPEC);

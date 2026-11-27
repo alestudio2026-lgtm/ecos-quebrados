@@ -39,6 +39,11 @@ public class GameEvents {
     public static void onIncomingDamage(LivingIncomingDamageEvent event) {
         LivingEntity target = event.getEntity();
         if (!(event.getSource().getEntity() instanceof LivingEntity attacker)) return;
+        // Set de Lumen: refleja parte del dano al atacante
+        if (target instanceof Player p && hasFullSet(p, "lumen") && attacker != p && p.getRandom().nextFloat() < 0.35f) {
+            attacker.hurt(p.damageSources().thorns(p), Math.max(1.0f, event.getAmount() * 0.3f));
+            if (p.level() instanceof ServerLevel s) s.sendParticles(ParticleTypes.END_ROD, p.getX(), p.getY(1.0), p.getZ(), 6, 0.4, 0.4, 0.4, 0.05);
+        }
         ItemStack weapon = attacker.getMainHandItem();
         if (!weapon.is(ModTags.SILVER_WEAPONS)) return;
         if (!target.getType().is(ModTags.CORRUPTED)) return;
@@ -59,6 +64,24 @@ public class GameEvents {
             player.removeEffect(MobEffects.WEAKNESS);
             player.removeEffect(MobEffects.WITHER);
         }
+        if (hasFullSet(player, "umbral") && player.level().getMaxLocalRawBrightness(player.blockPosition()) < 7) {
+            player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 45, 0, true, false));
+        }
+        if (hasFullSet(player, "eclipsium")) {
+            player.addEffect(new MobEffectInstance(MobEffects.JUMP, 45, 1, true, false));
+            if (!player.onGround() && player.getDeltaMovement().y < -0.5 && !player.isShiftKeyDown()) {
+                player.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 30, 0, true, false));
+            }
+        }
+    }
+
+    public static boolean hasFullSet(Player player, String material) {
+        for (EquipmentSlot slot : new EquipmentSlot[]{EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET}) {
+            ItemStack s = player.getItemBySlot(slot);
+            net.minecraft.resources.ResourceLocation key = net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(s.getItem());
+            if (!key.getNamespace().equals(EcosQuebrados.MODID) || !key.getPath().startsWith(material + "_")) return false;
+        }
+        return true;
     }
 
     public static boolean hasFullSilver(Player player) {
@@ -89,8 +112,14 @@ public class GameEvents {
         if (stack.is(ModTags.SILVER_WEAPONS)) {
             event.getToolTip().add(Component.translatable("tooltip.ecosquebrados.silver_weapon").withStyle(ChatFormatting.GRAY));
         }
-        if (stack.getItem() instanceof ArmorItem armor && armor.getMaterial().value() == com.samy.ecosquebrados.registry.ModArmorMaterials.SILVER.get()) {
-            event.getToolTip().add(Component.translatable("tooltip.ecosquebrados.silver_set").withStyle(ChatFormatting.DARK_AQUA));
+        if (stack.getItem() instanceof ArmorItem armor) {
+            var m = armor.getMaterial();
+            String key = null;
+            if (m.value() == com.samy.ecosquebrados.registry.ModArmorMaterials.SILVER.get()) key = "silver_set";
+            else if (m.value() == com.samy.ecosquebrados.registry.ModArmorMaterials.LUMEN.get()) key = "lumen_set";
+            else if (m.value() == com.samy.ecosquebrados.registry.ModArmorMaterials.UMBRAL.get()) key = "umbral_set";
+            else if (m.value() == com.samy.ecosquebrados.registry.ModArmorMaterials.ECLIPSIUM.get()) key = "eclipsium_set";
+            if (key != null) event.getToolTip().add(Component.translatable("tooltip.ecosquebrados." + key).withStyle(ChatFormatting.DARK_AQUA));
         }
         if (stack.is(ModItems.ECHO_FLOWER_TEA.get())) {
             event.getToolTip().add(Component.translatable("tooltip.ecosquebrados.purifies").withStyle(ChatFormatting.BLUE));

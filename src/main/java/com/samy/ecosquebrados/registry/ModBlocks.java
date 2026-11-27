@@ -122,6 +122,47 @@ public class ModBlocks {
     public static final DeferredBlock<Block> ASHEN_SOIL = reg("ashen_soil",
             () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COARSE_DIRT).mapColor(MapColor.COLOR_GRAY)));
 
+
+    // ===================== FASE 2: LUMEN =====================
+    public static final DeferredBlock<Block> CORRUPTED_STONE = reg("corrupted_stone",
+            () -> new CorruptedStoneBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE).mapColor(MapColor.COLOR_RED).lightLevel(s -> 2)));
+    public static final DeferredBlock<Block> CORRUPTED_LUMEN_BLOCK = reg("corrupted_lumen_block",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.AMETHYST_BLOCK).mapColor(MapColor.COLOR_RED).lightLevel(s -> 6)));
+    public static final DeferredBlock<Block> BUDDING_CORRUPTED_LUMEN = reg("budding_corrupted_lumen",
+            () -> new BuddingLumenBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BUDDING_AMETHYST).mapColor(MapColor.COLOR_RED).lightLevel(s -> 7)));
+    public static final DeferredBlock<Block> SMALL_CORRUPTED_LUMEN_BUD = reg("small_corrupted_lumen_bud",
+            () -> new AmethystClusterBlock(3.0f, 4.0f, BlockBehaviour.Properties.ofFullCopy(Blocks.SMALL_AMETHYST_BUD).mapColor(MapColor.COLOR_RED).lightLevel(s -> 2)));
+    public static final DeferredBlock<Block> CORRUPTED_LUMEN_CLUSTER = reg("corrupted_lumen_cluster",
+            () -> new AmethystClusterBlock(7.0f, 3.0f, BlockBehaviour.Properties.ofFullCopy(Blocks.AMETHYST_CLUSTER).mapColor(MapColor.COLOR_RED).lightLevel(s -> 6)));
+    public static final DeferredBlock<Block> LUMEN_CRYSTAL_BLOCK = reg("lumen_crystal_block",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.AMETHYST_BLOCK).mapColor(MapColor.COLOR_LIGHT_BLUE).lightLevel(s -> 12)));
+    public static final DeferredBlock<Block> LUMEN_LAMP = reg("lumen_lamp",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.SEA_LANTERN).mapColor(MapColor.COLOR_PURPLE).lightLevel(s -> 15)));
+    public static final DeferredBlock<Block> UMBRAL_MUSHROOM = reg("umbral_mushroom",
+            () -> new UmbralMushroomBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BROWN_MUSHROOM).lightLevel(s -> 8).mapColor(MapColor.COLOR_PURPLE)));
+    public static final DeferredBlock<Block> VIGIL_ALTAR = reg("vigil_altar",
+            () -> new VigilAltarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.CALCITE).strength(3.0f, 9.0f).noOcclusion().lightLevel(s -> 7)));
+
+    // ===================== FASE 3 =====================
+    public static final DeferredBlock<Block> SILVERSMITH_TABLE = reg("silversmith_table",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.SMITHING_TABLE)));
+    public static final DeferredBlock<Block> SUMMONING_PEDESTAL = reg("summoning_pedestal",
+            () -> new SummoningPedestalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE_BRICKS).strength(50.0f, 1200.0f).noOcclusion().lightLevel(s -> 5)));
+    public static final DeferredBlock<Block> UMBRAL_BLOCK = reg("umbral_block",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHERITE_BLOCK).strength(25.0f, 600.0f).mapColor(MapColor.COLOR_BLACK)));
+
+    // ===================== FASE 4: VELO QUEBRADO =====================
+    public static final DeferredBlock<Block> VEIL_STONE = reg("veil_stone",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.END_STONE).mapColor(MapColor.COLOR_PURPLE)));
+    public static final DeferredBlock<Block> VEIL_MOSS = reg("veil_moss",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.END_STONE).mapColor(MapColor.COLOR_MAGENTA).lightLevel(s -> 3)));
+    public static final DeferredBlock<Block> VEIL_STONE_BRICKS = reg("veil_stone_bricks",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.END_STONE_BRICKS).mapColor(MapColor.COLOR_PURPLE)));
+    public static final DeferredBlock<Block> ECLIPSIUM_ORE = reg("eclipsium_ore",
+            () -> new DropExperienceBlock(net.minecraft.util.valueproviders.UniformInt.of(4, 8), BlockBehaviour.Properties.ofFullCopy(Blocks.ANCIENT_DEBRIS).lightLevel(s -> 4)));
+    public static final DeferredBlock<Block> ECLIPSIUM_BLOCK = reg("eclipsium_block",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHERITE_BLOCK).mapColor(MapColor.COLOR_PURPLE).lightLevel(s -> 6)));
+
     // ---------------------------------------------------------------
 
     private static <B extends Block> DeferredBlock<B> reg(String name, Supplier<B> sup) {
