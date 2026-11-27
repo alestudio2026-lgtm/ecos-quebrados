@@ -332,13 +332,14 @@ def items():
             'umbral': ('#4e4860', {'a': '#141218', 'b': '#2a2630', 'c': '#403a48'}, '#c23b5a'),
             'eclipsium': ('#a04ac0', {'a': '#141218', 'b': '#2a2630', 'c': '#403a48'}, '#ffd060')}
     for m, (base, handle, acc) in mats.items():
+        import tools3 as T3
         for t in tools:
-            itex(f'{m}_{t}', I.tool(t, base, handle, acc))
+            itex(f'{m}_{t}', T3.make(m, t))
         gold, gem, curved = {'silver': ('#c9a64a', '#c23b5a', False), 'lumen': ('#e0e8ff', '#6ab0ff', False),
                              'umbral': ('#7a1a36', '#ff3a5a', True), 'eclipsium': ('#ffd060', '#ff6ae0', False)}[m]
         itex(f'{m}_sword', I.ornate_sword(base if m != 'silver' else '#c3cad6', gold, gem, curved=curved))
         for piece in ('helmet', 'chestplate', 'leggings', 'boots'):
-            itex(f'{m}_{piece}', I.armor(piece, base, acc))
+            itex(f'{m}_{piece}', T3.armor_icon(m, piece))
     itex('raw_silver', I.material('raw', '#9aa2b0'))
     itex('silver_ingot', I.material('ingot', '#b9c2cf'))
     itex('silver_nugget', I.material('nugget', '#b9c2cf'))
