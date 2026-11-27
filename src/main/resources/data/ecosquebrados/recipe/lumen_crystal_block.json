@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:lumen_shard"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:lumen_crystal_block",
+    "count": 1
+  }
+}

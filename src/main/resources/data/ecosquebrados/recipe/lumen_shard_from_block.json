@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ecosquebrados:lumen_crystal_block"
+    }
+  ],
+  "result": {
+    "id": "ecosquebrados:lumen_shard",
+    "count": 4
+  }
+}

@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_hoe"
+    "ecosquebrados:lumen_hoe",
+    "ecosquebrados:umbral_hoe",
+    "ecosquebrados:eclipsium_hoe"
   ]
 }

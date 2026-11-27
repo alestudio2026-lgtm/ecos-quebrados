@@ -1,6 +1,11 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_sword"
+    "ecosquebrados:lumen_sword",
+    "ecosquebrados:umbral_sword",
+    "ecosquebrados:eclipsium_sword",
+    "ecosquebrados:ash_scythe",
+    "ecosquebrados:hammer_of_the_fallen",
+    "ecosquebrados:echo_dagger"
   ]
 }

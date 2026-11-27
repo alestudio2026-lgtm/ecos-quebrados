@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "ecosquebrados:umbral_ingot"
+    },
+    "title": {
+      "translate": "advancement.ecosquebrados.umbral_ingot"
+    },
+    "description": {
+      "translate": "advancement.ecosquebrados.umbral_ingot.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ecosquebrados:umbral_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ecosquebrados:kill_colossus"
+}

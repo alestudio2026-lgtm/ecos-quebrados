@@ -1,0 +1,11 @@
+{
+  "type": "ecosquebrados:veil",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "ecosquebrados:veil",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ecosquebrados:shattered_veil"
+    }
+  }
+}

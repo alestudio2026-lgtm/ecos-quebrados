@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ele",
+    "lsl",
+    "ele"
+  ],
+  "key": {
+    "e": {
+      "item": "ecosquebrados:eclipsium_ingot"
+    },
+    "l": {
+      "item": "ecosquebrados:lumen_crystal_block"
+    },
+    "s": {
+      "item": "ecosquebrados:shadow_essence"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:echo_of_lumen",
+    "count": 1
+  }
+}

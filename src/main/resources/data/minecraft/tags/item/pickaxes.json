@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_pickaxe"
+    "ecosquebrados:lumen_pickaxe",
+    "ecosquebrados:umbral_pickaxe",
+    "ecosquebrados:eclipsium_pickaxe"
   ]
 }

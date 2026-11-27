@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ili",
+    "bSb",
+    "bbb"
+  ],
+  "key": {
+    "i": {
+      "item": "ecosquebrados:silver_ingot"
+    },
+    "l": {
+      "item": "ecosquebrados:lumen_shard"
+    },
+    "S": {
+      "item": "ecosquebrados:chiseled_shadow_slate"
+    },
+    "b": {
+      "item": "ecosquebrados:shadow_slate_bricks"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:summoning_pedestal",
+    "count": 1
+  }
+}

@@ -1,9 +1,17 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_helmet",
-    "ecosquebrados:silver_chestplate",
-    "ecosquebrados:silver_leggings",
-    "ecosquebrados:silver_boots"
+    "ecosquebrados:lumen_helmet",
+    "ecosquebrados:lumen_chestplate",
+    "ecosquebrados:lumen_leggings",
+    "ecosquebrados:lumen_boots",
+    "ecosquebrados:umbral_helmet",
+    "ecosquebrados:umbral_chestplate",
+    "ecosquebrados:umbral_leggings",
+    "ecosquebrados:umbral_boots",
+    "ecosquebrados:eclipsium_helmet",
+    "ecosquebrados:eclipsium_chestplate",
+    "ecosquebrados:eclipsium_leggings",
+    "ecosquebrados:eclipsium_boots"
   ]
 }

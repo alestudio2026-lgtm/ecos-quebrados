@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "ecosquebrados:silver_ingot"
+    },
+    "title": {
+      "translate": "advancement.ecosquebrados.silver_ingot"
+    },
+    "description": {
+      "translate": "advancement.ecosquebrados.silver_ingot.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ecosquebrados:silver_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ecosquebrados:root"
+}

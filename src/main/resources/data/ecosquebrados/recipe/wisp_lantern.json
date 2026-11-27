@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " l ",
+    "lCl",
+    " f "
+  ],
+  "key": {
+    "l": {
+      "item": "ecosquebrados:lumen_shard"
+    },
+    "C": {
+      "item": "ecosquebrados:crystal_lantern"
+    },
+    "f": {
+      "item": "ecosquebrados:echo_flower"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:wisp_lantern",
+    "count": 1
+  }
+}

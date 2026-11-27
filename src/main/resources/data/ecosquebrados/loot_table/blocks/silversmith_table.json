@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "ecosquebrados:blocks/silversmith_table",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ecosquebrados:silversmith_table"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

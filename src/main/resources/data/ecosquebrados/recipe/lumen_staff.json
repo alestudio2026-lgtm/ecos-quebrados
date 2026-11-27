@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  l",
+    " s ",
+    "s  "
+  ],
+  "key": {
+    "l": {
+      "item": "ecosquebrados:lumen_crystal_block"
+    },
+    "s": {
+      "item": "ecosquebrados:silver_ingot"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:lumen_staff",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:corrupted_lumen_shard"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:corrupted_lumen_block",
+    "count": 1
+  }
+}

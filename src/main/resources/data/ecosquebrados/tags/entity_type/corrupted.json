@@ -1,7 +1,14 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:withered",
-    "#minecraft:undead"
+    "ecosquebrados:crystal_stalker",
+    "ecosquebrados:quartz_spider",
+    "ecosquebrados:hollow_knight",
+    "ecosquebrados:gargoyle",
+    "ecosquebrados:shadow_wanderer",
+    "ecosquebrados:eclipse_herald",
+    "ecosquebrados:fractured_colossus",
+    "ecosquebrados:ash_queen",
+    "ecosquebrados:first_echo"
   ]
 }

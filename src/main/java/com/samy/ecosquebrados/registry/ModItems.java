@@ -37,14 +37,14 @@ public class ModItems {
             () -> new HoeItem(ModTiers.SILVER, new Item.Properties().attributes(DiggerItem.createAttributes(ModTiers.SILVER, -2.0f, -1.0f))));
 
     // ===================== ARMADURA DE PLATA =====================
-    public static final DeferredItem<ArmorItem> SILVER_HELMET = ITEMS.register("silver_helmet",
-            () -> new ArmorItem(ModArmorMaterials.SILVER, ArmorItem.Type.HELMET, new Item.Properties().durability(ArmorItem.Type.HELMET.getDurability(18))));
-    public static final DeferredItem<ArmorItem> SILVER_CHESTPLATE = ITEMS.register("silver_chestplate",
-            () -> new ArmorItem(ModArmorMaterials.SILVER, ArmorItem.Type.CHESTPLATE, new Item.Properties().durability(ArmorItem.Type.CHESTPLATE.getDurability(18))));
-    public static final DeferredItem<ArmorItem> SILVER_LEGGINGS = ITEMS.register("silver_leggings",
-            () -> new ArmorItem(ModArmorMaterials.SILVER, ArmorItem.Type.LEGGINGS, new Item.Properties().durability(ArmorItem.Type.LEGGINGS.getDurability(18))));
-    public static final DeferredItem<ArmorItem> SILVER_BOOTS = ITEMS.register("silver_boots",
-            () -> new ArmorItem(ModArmorMaterials.SILVER, ArmorItem.Type.BOOTS, new Item.Properties().durability(ArmorItem.Type.BOOTS.getDurability(18))));
+    public static final DeferredItem<GeoArmorPieceItem> SILVER_HELMET = ITEMS.register("silver_helmet",
+            () -> new GeoArmorPieceItem(ModArmorMaterials.SILVER, ArmorItem.Type.HELMET, new Item.Properties().durability(ArmorItem.Type.HELMET.getDurability(18)), "silver_armor"));
+    public static final DeferredItem<GeoArmorPieceItem> SILVER_CHESTPLATE = ITEMS.register("silver_chestplate",
+            () -> new GeoArmorPieceItem(ModArmorMaterials.SILVER, ArmorItem.Type.CHESTPLATE, new Item.Properties().durability(ArmorItem.Type.CHESTPLATE.getDurability(18)), "silver_armor"));
+    public static final DeferredItem<GeoArmorPieceItem> SILVER_LEGGINGS = ITEMS.register("silver_leggings",
+            () -> new GeoArmorPieceItem(ModArmorMaterials.SILVER, ArmorItem.Type.LEGGINGS, new Item.Properties().durability(ArmorItem.Type.LEGGINGS.getDurability(18)), "silver_armor"));
+    public static final DeferredItem<GeoArmorPieceItem> SILVER_BOOTS = ITEMS.register("silver_boots",
+            () -> new GeoArmorPieceItem(ModArmorMaterials.SILVER, ArmorItem.Type.BOOTS, new Item.Properties().durability(ArmorItem.Type.BOOTS.getDurability(18)), "silver_armor"));
 
     // ===================== COMIDA Y BEBIDA =====================
     public static final DeferredItem<Item> ASH_BERRIES = ITEMS.register("ash_berries",
@@ -81,10 +81,10 @@ public class ModItems {
     public static final DeferredItem<AxeItem> LUMEN_AXE = axe("lumen", ModTiers.LUMEN, 5.0f, -3.0f);
     public static final DeferredItem<ShovelItem> LUMEN_SHOVEL = shovel("lumen", ModTiers.LUMEN);
     public static final DeferredItem<HoeItem> LUMEN_HOE = hoe("lumen", ModTiers.LUMEN);
-    public static final DeferredItem<ArmorItem> LUMEN_HELMET = armor("lumen", ModArmorMaterials.LUMEN, ArmorItem.Type.HELMET, 33);
-    public static final DeferredItem<ArmorItem> LUMEN_CHESTPLATE = armor("lumen", ModArmorMaterials.LUMEN, ArmorItem.Type.CHESTPLATE, 33);
-    public static final DeferredItem<ArmorItem> LUMEN_LEGGINGS = armor("lumen", ModArmorMaterials.LUMEN, ArmorItem.Type.LEGGINGS, 33);
-    public static final DeferredItem<ArmorItem> LUMEN_BOOTS = armor("lumen", ModArmorMaterials.LUMEN, ArmorItem.Type.BOOTS, 33);
+    public static final DeferredItem<GeoArmorPieceItem> LUMEN_HELMET = armor("lumen", ModArmorMaterials.LUMEN, ArmorItem.Type.HELMET, 33);
+    public static final DeferredItem<GeoArmorPieceItem> LUMEN_CHESTPLATE = armor("lumen", ModArmorMaterials.LUMEN, ArmorItem.Type.CHESTPLATE, 33);
+    public static final DeferredItem<GeoArmorPieceItem> LUMEN_LEGGINGS = armor("lumen", ModArmorMaterials.LUMEN, ArmorItem.Type.LEGGINGS, 33);
+    public static final DeferredItem<GeoArmorPieceItem> LUMEN_BOOTS = armor("lumen", ModArmorMaterials.LUMEN, ArmorItem.Type.BOOTS, 33);
     public static final DeferredItem<Item> LUMEN_STAFF = ITEMS.register("lumen_staff",
             () -> new LumenStaffItem(new Item.Properties().durability(320).rarity(Rarity.RARE)));
     public static final DeferredItem<Item> LUMEN_FRUIT = ITEMS.register("lumen_fruit",
@@ -103,10 +103,10 @@ public class ModItems {
     public static final DeferredItem<AxeItem> UMBRAL_AXE = axe("umbral", ModTiers.UMBRAL, 5.0f, -3.0f);
     public static final DeferredItem<ShovelItem> UMBRAL_SHOVEL = shovel("umbral", ModTiers.UMBRAL);
     public static final DeferredItem<HoeItem> UMBRAL_HOE = hoe("umbral", ModTiers.UMBRAL);
-    public static final DeferredItem<ArmorItem> UMBRAL_HELMET = armor("umbral", ModArmorMaterials.UMBRAL, ArmorItem.Type.HELMET, 35);
-    public static final DeferredItem<ArmorItem> UMBRAL_CHESTPLATE = armor("umbral", ModArmorMaterials.UMBRAL, ArmorItem.Type.CHESTPLATE, 35);
-    public static final DeferredItem<ArmorItem> UMBRAL_LEGGINGS = armor("umbral", ModArmorMaterials.UMBRAL, ArmorItem.Type.LEGGINGS, 35);
-    public static final DeferredItem<ArmorItem> UMBRAL_BOOTS = armor("umbral", ModArmorMaterials.UMBRAL, ArmorItem.Type.BOOTS, 35);
+    public static final DeferredItem<GeoArmorPieceItem> UMBRAL_HELMET = armor("umbral", ModArmorMaterials.UMBRAL, ArmorItem.Type.HELMET, 35);
+    public static final DeferredItem<GeoArmorPieceItem> UMBRAL_CHESTPLATE = armor("umbral", ModArmorMaterials.UMBRAL, ArmorItem.Type.CHESTPLATE, 35);
+    public static final DeferredItem<GeoArmorPieceItem> UMBRAL_LEGGINGS = armor("umbral", ModArmorMaterials.UMBRAL, ArmorItem.Type.LEGGINGS, 35);
+    public static final DeferredItem<GeoArmorPieceItem> UMBRAL_BOOTS = armor("umbral", ModArmorMaterials.UMBRAL, ArmorItem.Type.BOOTS, 35);
     public static final DeferredItem<Item> COLOSSUS_CORE = ITEMS.register("colossus_core",
             () -> new LoreItem(new Item.Properties().rarity(Rarity.EPIC).fireResistant(), "colossus_core"));
     public static final DeferredItem<Item> CRYSTAL_HEART = ITEMS.register("crystal_heart",
@@ -134,10 +134,10 @@ public class ModItems {
     public static final DeferredItem<AxeItem> ECLIPSIUM_AXE = axe("eclipsium", ModTiers.ECLIPSIUM, 5.0f, -3.0f);
     public static final DeferredItem<ShovelItem> ECLIPSIUM_SHOVEL = shovel("eclipsium", ModTiers.ECLIPSIUM);
     public static final DeferredItem<HoeItem> ECLIPSIUM_HOE = hoe("eclipsium", ModTiers.ECLIPSIUM);
-    public static final DeferredItem<ArmorItem> ECLIPSIUM_HELMET = armor("eclipsium", ModArmorMaterials.ECLIPSIUM, ArmorItem.Type.HELMET, 40);
-    public static final DeferredItem<ArmorItem> ECLIPSIUM_CHESTPLATE = armor("eclipsium", ModArmorMaterials.ECLIPSIUM, ArmorItem.Type.CHESTPLATE, 40);
-    public static final DeferredItem<ArmorItem> ECLIPSIUM_LEGGINGS = armor("eclipsium", ModArmorMaterials.ECLIPSIUM, ArmorItem.Type.LEGGINGS, 40);
-    public static final DeferredItem<ArmorItem> ECLIPSIUM_BOOTS = armor("eclipsium", ModArmorMaterials.ECLIPSIUM, ArmorItem.Type.BOOTS, 40);
+    public static final DeferredItem<GeoArmorPieceItem> ECLIPSIUM_HELMET = armor("eclipsium", ModArmorMaterials.ECLIPSIUM, ArmorItem.Type.HELMET, 40);
+    public static final DeferredItem<GeoArmorPieceItem> ECLIPSIUM_CHESTPLATE = armor("eclipsium", ModArmorMaterials.ECLIPSIUM, ArmorItem.Type.CHESTPLATE, 40);
+    public static final DeferredItem<GeoArmorPieceItem> ECLIPSIUM_LEGGINGS = armor("eclipsium", ModArmorMaterials.ECLIPSIUM, ArmorItem.Type.LEGGINGS, 40);
+    public static final DeferredItem<GeoArmorPieceItem> ECLIPSIUM_BOOTS = armor("eclipsium", ModArmorMaterials.ECLIPSIUM, ArmorItem.Type.BOOTS, 40);
     public static final DeferredItem<Item> HAMMER_OF_THE_FALLEN = ITEMS.register("hammer_of_the_fallen",
             () -> new FallenHammerItem(ModTiers.UMBRAL, new Item.Properties().rarity(Rarity.EPIC)
                     .attributes(SwordItem.createAttributes(ModTiers.UMBRAL, 8, -3.3f))));
@@ -202,14 +202,14 @@ public class ModItems {
         return ITEMS.register(mat + "_hoe", () -> new HoeItem(tier, props(mat).attributes(DiggerItem.createAttributes(tier, -3.0f, 0.0f))));
     }
 
-    private static DeferredItem<ArmorItem> armor(String mat, net.minecraft.core.Holder<ArmorMaterial> material, ArmorItem.Type type, int factor) {
+    private static DeferredItem<GeoArmorPieceItem> armor(String mat, net.minecraft.core.Holder<ArmorMaterial> material, ArmorItem.Type type, int factor) {
         String piece = switch (type) {
             case HELMET -> "helmet";
             case CHESTPLATE -> "chestplate";
             case LEGGINGS -> "leggings";
             default -> "boots";
         };
-        return ITEMS.register(mat + "_" + piece, () -> new ArmorItem(material, type, props(mat).durability(type.getDurability(factor))));
+        return ITEMS.register(mat + "_" + piece, () -> new GeoArmorPieceItem(material, type, props(mat).durability(type.getDurability(factor)), mat + "_armor"));
     }
 
     private static Item.Properties props(String mat) {

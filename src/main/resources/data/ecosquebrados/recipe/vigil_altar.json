@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ifi",
+    "bMb",
+    "bbb"
+  ],
+  "key": {
+    "i": {
+      "item": "ecosquebrados:silver_ingot"
+    },
+    "f": {
+      "item": "ecosquebrados:echo_flower"
+    },
+    "M": {
+      "item": "ecosquebrados:chiseled_pale_marble"
+    },
+    "b": {
+      "item": "ecosquebrados:pale_marble_bricks"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:vigil_altar",
+    "count": 1
+  }
+}

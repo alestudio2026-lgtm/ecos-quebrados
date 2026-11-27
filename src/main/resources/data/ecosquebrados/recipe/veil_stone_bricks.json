@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:veil_stone"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:veil_stone_bricks",
+    "count": 4
+  }
+}

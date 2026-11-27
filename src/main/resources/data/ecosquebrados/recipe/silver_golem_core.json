@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "nln",
+    "lsl",
+    "nln"
+  ],
+  "key": {
+    "n": {
+      "item": "ecosquebrados:silver_nugget"
+    },
+    "l": {
+      "item": "ecosquebrados:lumen_shard"
+    },
+    "s": {
+      "item": "ecosquebrados:silver_ingot"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:silver_golem_core",
+    "count": 1
+  }
+}

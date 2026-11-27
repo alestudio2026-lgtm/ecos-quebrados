@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_boots"
+    "ecosquebrados:lumen_boots",
+    "ecosquebrados:umbral_boots",
+    "ecosquebrados:eclipsium_boots"
   ]
 }

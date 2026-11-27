@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  e",
+    " l ",
+    "s  "
+  ],
+  "key": {
+    "e": {
+      "item": "ecosquebrados:eclipsium_ingot"
+    },
+    "l": {
+      "item": "ecosquebrados:lumen_shard"
+    },
+    "s": {
+      "item": "ecosquebrados:shadow_essence"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:echo_dagger",
+    "count": 1
+  }
+}

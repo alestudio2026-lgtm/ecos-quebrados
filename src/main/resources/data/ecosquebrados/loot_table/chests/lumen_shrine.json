@@ -1,0 +1,293 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "ecosquebrados:chests/lumen_shrine",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 7
+      },
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ecosquebrados:lumen_shard",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ecosquebrados:corrupted_lumen_shard",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ecosquebrados:echo_flower_tea",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ecosquebrados:lumen_fruit",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ecosquebrados:silver_nugget",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 8
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:amethyst_shard",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              },
+              "add": false
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ecosquebrados:wisp_lantern",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:experience_bottle",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              },
+              "add": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": {
+                "raw": "Diario del Vigilante I"
+              },
+              "author": "Vigilante desconocido",
+              "generation": 2
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Dia 1. La gran gema Lumen ha vuelto a vibrar. Los mas viejos dicen que es solo el frio. Yo no lo creo.",
+                "Esta noche la luna tenia un borde rojo. Los cuervos no dejaron de graznar hasta el amanecer."
+              ],
+              "mode": {
+                "type": "minecraft:replace_all"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": {
+                "raw": "Diario del Vigilante II"
+              },
+              "author": "Vigilante desconocido",
+              "generation": 2
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "El Lumen se ha quebrado. Vi los fragmentos caer como estrellas hacia la tierra.",
+                "Donde caen, la piedra se vuelve carmesi y los arboles se secan hasta la ceniza."
+              ],
+              "mode": {
+                "type": "minecraft:replace_all"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": {
+                "raw": "Diario del Vigilante III"
+              },
+              "author": "Vigilante desconocido",
+              "generation": 2
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "La plata lunar quema a los corrompidos. Hemos forjado espadas con lo poco que queda.",
+                "Si encuentras esto: un altar de los Vigilantes puede purificar el cristal. Necesitara plata."
+              ],
+              "mode": {
+                "type": "minecraft:replace_all"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": {
+                "raw": "Diario del Vigilante IV"
+              },
+              "author": "Vigilante desconocido",
+              "generation": 2
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "El Coloso que custodiaba la gema ya no nos reconoce. Su corazon de cristal late con odio.",
+                "Solo un Corazon de Cristal ofrecido en el pedestal lo despertara para el combate final."
+              ],
+              "mode": {
+                "type": "minecraft:replace_all"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": {
+                "raw": "Diario del Vigilante V"
+              },
+              "author": "Vigilante desconocido",
+              "generation": 2
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Nuestra reina ha cambiado. La ceniza la viste ahora. Sus caballeros vacios aun la obedecen.",
+                "Dicen que guarda la Llave del Velo, la puerta hacia donde la Umbra espera."
+              ],
+              "mode": {
+                "type": "minecraft:replace_all"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": {
+                "raw": "Diario del Vigilante VI"
+              },
+              "author": "Vigilante desconocido",
+              "generation": 2
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Mas alla del Velo esta el Primer Eco: la oscuridad que el Lumen contenia.",
+                "Si lees esto, termina lo que empezamos. Que la plata te guie. - El ultimo Vigilante"
+              ],
+              "mode": {
+                "type": "minecraft:replace_all"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 6
+        }
+      ]
+    }
+  ]
+}

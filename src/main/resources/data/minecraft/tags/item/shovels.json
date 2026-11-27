@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_shovel"
+    "ecosquebrados:lumen_shovel",
+    "ecosquebrados:umbral_shovel",
+    "ecosquebrados:eclipsium_shovel"
   ]
 }

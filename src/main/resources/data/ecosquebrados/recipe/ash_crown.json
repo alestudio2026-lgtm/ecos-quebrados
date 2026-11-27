@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "uau",
+    "uCu"
+  ],
+  "key": {
+    "u": {
+      "item": "ecosquebrados:umbral_ingot"
+    },
+    "a": {
+      "item": "ecosquebrados:ash_dust"
+    },
+    "C": {
+      "item": "ecosquebrados:colossus_core"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:ash_crown",
+    "count": 1
+  }
+}

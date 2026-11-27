@@ -60,6 +60,12 @@
         "weight": 4,
         "minCount": 2,
         "maxCount": 3
+      },
+      {
+        "type": "ecosquebrados:crystal_fox",
+        "weight": 3,
+        "minCount": 1,
+        "maxCount": 2
       }
     ],
     "monster": [
@@ -116,6 +122,18 @@
         "weight": 70,
         "minCount": 1,
         "maxCount": 3
+      },
+      {
+        "type": "ecosquebrados:gargoyle",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "ecosquebrados:shadow_wanderer",
+        "weight": 25,
+        "minCount": 1,
+        "maxCount": 2
       }
     ]
   },
@@ -180,6 +198,7 @@
       "minecraft:spring_lava"
     ],
     [
+      "minecraft:glow_lichen",
       "ecosquebrados:withered_forest_trees",
       "ecosquebrados:patch_withered_grass_dense",
       "ecosquebrados:patch_echo_flower",

@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_helmet"
+    "ecosquebrados:lumen_helmet",
+    "ecosquebrados:umbral_helmet",
+    "ecosquebrados:eclipsium_helmet"
   ]
 }

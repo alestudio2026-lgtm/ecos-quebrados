@@ -1,19 +1,6 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:ash_log",
-    "ecosquebrados:ash_wood",
-    "ecosquebrados:stripped_ash_log",
-    "ecosquebrados:stripped_ash_wood",
-    "ecosquebrados:ash_planks",
-    "ecosquebrados:ash_stairs",
-    "ecosquebrados:ash_slab",
-    "ecosquebrados:ash_fence",
-    "ecosquebrados:ash_fence_gate",
-    "ecosquebrados:ash_door",
-    "ecosquebrados:ash_trapdoor",
-    "ecosquebrados:ash_button",
-    "ecosquebrados:ash_pressure_plate",
-    "ecosquebrados:arcane_bookshelf"
+    "ecosquebrados:silversmith_table"
   ]
 }

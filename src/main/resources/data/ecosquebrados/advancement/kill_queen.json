@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "ecosquebrados:ash_crown"
+    },
+    "title": {
+      "translate": "advancement.ecosquebrados.kill_queen"
+    },
+    "description": {
+      "translate": "advancement.ecosquebrados.kill_queen.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "ecosquebrados:ash_queen"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ecosquebrados:umbral_ingot"
+}

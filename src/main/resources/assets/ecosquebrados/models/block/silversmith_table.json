@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ecosquebrados:block/silversmith_table_side",
+    "north": "ecosquebrados:block/silversmith_table_side",
+    "south": "ecosquebrados:block/silversmith_table_side",
+    "east": "ecosquebrados:block/silversmith_table_side",
+    "west": "ecosquebrados:block/silversmith_table_side",
+    "up": "ecosquebrados:block/silversmith_table_top",
+    "down": "ecosquebrados:block/silversmith_table_bottom"
+  }
+}

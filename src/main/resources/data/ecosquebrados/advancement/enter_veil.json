@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "ecosquebrados:veil_key"
+    },
+    "title": {
+      "translate": "advancement.ecosquebrados.enter_veil"
+    },
+    "description": {
+      "translate": "advancement.ecosquebrados.enter_veil.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "d": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "ecosquebrados:veil"
+      }
+    }
+  },
+  "parent": "ecosquebrados:kill_queen"
+}

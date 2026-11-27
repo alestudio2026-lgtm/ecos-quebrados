@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "ecosquebrados:silver_golem_core"
+    },
+    "title": {
+      "translate": "advancement.ecosquebrados.golem"
+    },
+    "description": {
+      "translate": "advancement.ecosquebrados.golem.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ecosquebrados:silver_golem_core"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ecosquebrados:silver_ingot"
+}

@@ -1,0 +1,83 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 656914,
+    "fog_color": 1707818,
+    "water_color": 4005724,
+    "water_fog_color": 1182238,
+    "mood_sound": {
+      "sound": "ecosquebrados:ambient.withered_forest.mood",
+      "tick_delay": 3000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "music": {
+      "sound": "ecosquebrados:music.withered_forest",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:reverse_portal"
+      },
+      "probability": 0.01
+    }
+  },
+  "spawners": {
+    "axolotls": [],
+    "misc": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [],
+    "creature": [],
+    "ambient": [],
+    "monster": [
+      {
+        "type": "ecosquebrados:shadow_wanderer",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "ecosquebrados:hollow_knight",
+        "weight": 30,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "ecosquebrados:crystal_stalker",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "ecosquebrados:eclipse_herald",
+        "weight": 4,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "ecosquebrados:ore_eclipsium"
+    ],
+    [],
+    [],
+    [
+      "ecosquebrados:veil_lumen_clusters",
+      "ecosquebrados:patch_umbral_mushroom_veil"
+    ]
+  ]
+}

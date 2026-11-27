@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ecosquebrados:eclipsium_block"
+    }
+  ],
+  "result": {
+    "id": "ecosquebrados:eclipsium_ingot",
+    "count": 9
+  }
+}

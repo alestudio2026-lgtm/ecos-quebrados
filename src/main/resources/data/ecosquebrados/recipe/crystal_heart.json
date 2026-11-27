@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "lcl",
+    "csc",
+    "lcl"
+  ],
+  "key": {
+    "l": {
+      "item": "ecosquebrados:lumen_shard"
+    },
+    "c": {
+      "item": "ecosquebrados:corrupted_lumen_shard"
+    },
+    "s": {
+      "item": "ecosquebrados:silver_block"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:crystal_heart",
+    "count": 1
+  }
+}

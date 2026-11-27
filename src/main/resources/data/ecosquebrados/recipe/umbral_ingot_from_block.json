@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ecosquebrados:umbral_block"
+    }
+  ],
+  "result": {
+    "id": "ecosquebrados:umbral_ingot",
+    "count": 9
+  }
+}

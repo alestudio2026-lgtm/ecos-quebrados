@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ecosquebrados:hollow_steel"
+    },
+    {
+      "item": "ecosquebrados:hollow_steel"
+    },
+    {
+      "item": "ecosquebrados:hollow_steel"
+    },
+    {
+      "item": "ecosquebrados:hollow_steel"
+    },
+    {
+      "item": "ecosquebrados:shadow_essence"
+    },
+    {
+      "item": "ecosquebrados:shadow_essence"
+    },
+    {
+      "item": "ecosquebrados:lumen_shard"
+    }
+  ],
+  "result": {
+    "id": "ecosquebrados:umbral_ingot",
+    "count": 1
+  }
+}

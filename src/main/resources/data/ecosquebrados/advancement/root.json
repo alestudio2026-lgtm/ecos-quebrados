@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "ecosquebrados:silver_sword"
+    },
+    "title": {
+      "translate": "advancement.ecosquebrados.root"
+    },
+    "description": {
+      "translate": "advancement.ecosquebrados.root.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "ecosquebrados:textures/block/shadow_slate_bricks.png"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ecosquebrados:raw_silver"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "id": "ecosquebrados:silver_chestplate"
+    },
+    "title": {
+      "translate": "advancement.ecosquebrados.silver_armor"
+    },
+    "description": {
+      "translate": "advancement.ecosquebrados.silver_armor.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ecosquebrados:silver_helmet"
+          }
+        ]
+      }
+    },
+    "chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ecosquebrados:silver_chestplate"
+          }
+        ]
+      }
+    },
+    "leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ecosquebrados:silver_leggings"
+          }
+        ]
+      }
+    },
+    "boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ecosquebrados:silver_boots"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ecosquebrados:silver_ingot"
+}

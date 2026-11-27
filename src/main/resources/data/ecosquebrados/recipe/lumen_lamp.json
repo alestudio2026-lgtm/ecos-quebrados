@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "nln",
+    "lgl",
+    "nln"
+  ],
+  "key": {
+    "n": {
+      "item": "ecosquebrados:silver_nugget"
+    },
+    "l": {
+      "item": "ecosquebrados:lumen_shard"
+    },
+    "g": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:lumen_lamp",
+    "count": 2
+  }
+}

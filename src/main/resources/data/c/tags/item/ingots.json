@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_ingot"
+    "ecosquebrados:umbral_ingot",
+    "ecosquebrados:eclipsium_ingot"
   ]
 }

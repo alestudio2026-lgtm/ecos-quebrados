@@ -32,6 +32,14 @@ for bsf in glob.glob(f'{R}/blockstates/*.json'):
 java = ''.join(open(f).read() for f in glob.glob(f'{J}/**/*.java', recursive=True))
 blocks = set(re.findall(r'reg\("([a-z_]+)"', java)) | set(re.findall(r'BLOCKS\.register\("([a-z_]+)"', java))
 items = set(re.findall(r'ITEMS\.register(?:SimpleItem)?\("([a-z_]+)"', java)) | set(re.findall(r'reg\("([a-z_]+)"', java))
+ents = set(re.findall(r'(?:reg|bolt)\("([a-z_]+)"', open(f'{J}/com/samy/ecosquebrados/registry/ModEntities.java').read()))
+items = {i for i in items if not i.startswith('entity.') and i not in ents}
+blocks -= ents
+for mat in ('lumen', 'umbral', 'eclipsium'):
+    items |= {f'{mat}_{p}' for p in ('sword', 'pickaxe', 'axe', 'shovel', 'hoe', 'helmet', 'chestplate', 'leggings', 'boots')}
+    for p in ('armor',):
+        if not os.path.exists(f'{R}/geo/item/armor/{mat}_armor.geo.json'): errors.append(f'falta armadura 3d {mat}')
+items |= {e + '_spawn_egg' for e in re.findall(r'egg\("([a-z_]+)"', java)}
 lang = json.load(open(f'{R}/lang/es_es.json'))
 for b in blocks:
     if not os.path.exists(f'{R}/blockstates/{b}.json'): errors.append(f'blockstate faltante: {b}')
@@ -40,7 +48,7 @@ for i in items:
     if not os.path.exists(f'{R}/models/item/{i}.json'): errors.append(f'modelo de item faltante: {i}')
     else: check_model(f'ecosquebrados:item/{i}')
     if f'item.ecosquebrados.{i}' not in lang and f'block.ecosquebrados.{i}' not in lang: errors.append(f'traduccion faltante: item {i}')
-for e in ('raven', 'ashen_deer', 'withered'):
+for e in ('raven', 'ashen_deer', 'withered', 'crystal_fox', 'crystal_stalker', 'quartz_spider', 'hollow_knight', 'gargoyle', 'shadow_wanderer', 'eclipse_herald', 'fractured_colossus', 'silver_golem', 'wisp', 'hermit', 'ash_queen', 'first_echo'):
     for p in (f'geo/entity/{e}.geo.json', f'animations/entity/{e}.animation.json', f'textures/entity/{e}.png'):
         if not os.path.exists(f'{R}/{p}'): errors.append(f'falta {p}')
 snd = json.load(open(f'{R}/sounds.json'))

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ecosquebrados:ash_berries"
+    },
+    {
+      "item": "ecosquebrados:lumen_shard"
+    },
+    {
+      "item": "minecraft:apple"
+    }
+  ],
+  "result": {
+    "id": "ecosquebrados:lumen_fruit",
+    "count": 2
+  }
+}

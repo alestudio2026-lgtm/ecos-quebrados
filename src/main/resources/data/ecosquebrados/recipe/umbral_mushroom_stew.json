@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "ecosquebrados:umbral_mushroom"
+    },
+    {
+      "item": "ecosquebrados:umbral_mushroom"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    }
+  ],
+  "result": {
+    "id": "ecosquebrados:umbral_mushroom_stew",
+    "count": 1
+  }
+}

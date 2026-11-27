@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "ecosquebrados:lumen_shard"
+    },
+    "title": {
+      "translate": "advancement.ecosquebrados.lumen_shard"
+    },
+    "description": {
+      "translate": "advancement.ecosquebrados.lumen_shard.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ecosquebrados:lumen_shard"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ecosquebrados:root"
+}

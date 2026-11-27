@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ii",
+    "pp",
+    "pp"
+  ],
+  "key": {
+    "i": {
+      "item": "ecosquebrados:silver_ingot"
+    },
+    "p": {
+      "item": "ecosquebrados:ash_planks"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:silversmith_table",
+    "count": 1
+  }
+}

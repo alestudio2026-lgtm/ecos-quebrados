@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "ecosquebrados:raw_eclipsium"
+    },
+    {
+      "item": "ecosquebrados:umbral_mushroom"
+    },
+    {
+      "item": "ecosquebrados:lumen_fruit"
+    }
+  ],
+  "result": {
+    "id": "ecosquebrados:eclipse_elixir",
+    "count": 1
+  }
+}

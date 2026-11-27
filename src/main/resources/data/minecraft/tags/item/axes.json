@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_axe"
+    "ecosquebrados:lumen_axe",
+    "ecosquebrados:umbral_axe",
+    "ecosquebrados:eclipsium_axe"
   ]
 }

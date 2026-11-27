@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "ecosquebrados:block/veil_moss",
+    "side": "ecosquebrados:block/veil_stone",
+    "bottom": "ecosquebrados:block/veil_stone"
+  }
+}

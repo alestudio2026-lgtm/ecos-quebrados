@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "ecosquebrados:raw_eclipsium"
+  },
+  "result": {
+    "id": "ecosquebrados:eclipsium_ingot"
+  },
+  "experience": 2.0,
+  "cookingtime": 400
+}

@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_chestplate"
+    "ecosquebrados:lumen_chestplate",
+    "ecosquebrados:umbral_chestplate",
+    "ecosquebrados:eclipsium_chestplate"
   ]
 }

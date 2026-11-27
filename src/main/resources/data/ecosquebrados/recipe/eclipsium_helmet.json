@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "ecosquebrados:eclipsium_ingot"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:eclipsium_helmet",
+    "count": 1
+  }
+}

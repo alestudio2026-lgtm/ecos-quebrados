@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "ecosquebrados:silver_leggings"
+    "ecosquebrados:lumen_leggings",
+    "ecosquebrados:umbral_leggings",
+    "ecosquebrados:eclipsium_leggings"
   ]
 }

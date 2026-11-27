@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ecosquebrados:block/small_corrupted_lumen_bud"
+  }
+}

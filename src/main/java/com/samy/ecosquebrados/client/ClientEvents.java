@@ -26,7 +26,7 @@ public class ClientEvents {
         event.registerEntityRenderer(ModEntities.FRACTURED_COLOSSUS.get(), ctx -> new ModGeoRenderer<>(ctx, "fractured_colossus", 1.6f, true));
         event.registerEntityRenderer(ModEntities.SILVER_GOLEM.get(), ctx -> new ModGeoRenderer<>(ctx, "silver_golem", 0.8f, true));
         event.registerEntityRenderer(ModEntities.WISP.get(), ctx -> new ModGeoRenderer<>(ctx, "wisp", 0.0f, true));
-        event.registerEntityRenderer(ModEntities.HERMIT.get(), ctx -> new ModGeoRenderer<>(ctx, "hermit", 0.5f, false));
+        event.registerEntityRenderer(ModEntities.HERMIT.get(), ctx -> new ModGeoRenderer<>(ctx, "hermit", 0.5f, true));
         event.registerEntityRenderer(ModEntities.ASH_QUEEN.get(), ctx -> new ModGeoRenderer<>(ctx, "ash_queen", 0.7f, true));
         event.registerEntityRenderer(ModEntities.FIRST_ECHO.get(), ctx -> new ModGeoRenderer<>(ctx, "first_echo", 0.0f, true));
         event.registerEntityRenderer(ModEntities.LUMEN_BOLT.get(), ctx -> new ThrownItemRenderer<>(ctx, 1.2f, true));

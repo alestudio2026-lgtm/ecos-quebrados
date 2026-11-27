@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "uCu",
+    "usu",
+    " s "
+  ],
+  "key": {
+    "u": {
+      "item": "ecosquebrados:umbral_ingot"
+    },
+    "C": {
+      "item": "ecosquebrados:colossus_core"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "ecosquebrados:hammer_of_the_fallen",
+    "count": 1
+  }
+}

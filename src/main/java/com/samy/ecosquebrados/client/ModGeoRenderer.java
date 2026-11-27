@@ -13,7 +13,7 @@ import software.bernie.geckolib.renderer.layer.AutoGlowingGeoLayer;
 /** Renderer generico de GeckoLib para los mobs del mod (con soporte de crias). */
 public class ModGeoRenderer<T extends LivingEntity & GeoEntity> extends GeoEntityRenderer<T> {
     public ModGeoRenderer(EntityRendererProvider.Context ctx, String name, float shadow) {
-        this(ctx, name, shadow, false);
+        this(ctx, name, shadow, true);
     }
 
     public ModGeoRenderer(EntityRendererProvider.Context ctx, String name, float shadow, boolean glows) {
